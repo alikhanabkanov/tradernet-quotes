@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Котировки</string>
+    <string name="quotes_title">Котировки</string>
+    <string name="quotes_connecting">Подключение…</string>
+    <string name="quotes_tab_default">Мой список</string>
+    <string name="quotes_tab_top_russia">Топ-30 РФ</string>
+    <string name="quotes_error">Не удалось загрузить список бумаг.\nПроверьте подключение к интернету.</string>
+    <string name="quotes_retry">Повторить</string>
+</resources>
